@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jay Bhole Weather AI</title>
+    <meta name="description" content="Jay Bhole Weather AI - Simple, mobile-friendly weather with Hindi advice." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>??</text></svg>">
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header" role="banner">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">?????</span>
+          <h1 class="brand-title">Jay Bhole Weather AI</h1>
+        </div>
+      </header>
+
+      <main class="app-main" role="main">
+        <section class="search" aria-label="City search">
+          <label for="city-input" class="sr-only">Enter city</label>
+          <div class="search-row">
+            <input id="city-input" type="text" inputmode="text" placeholder="Enter city name" autocomplete="off" />
+            <button id="get-weather" class="primary">Get Weather</button>
+          </div>
+          <p id="helper" class="helper">Tip: Try Delhi, Mumbai, Indore, Pune, Varanasi?</p>
+        </section>
+
+        <section id="status" class="status" aria-live="polite"></section>
+
+        <section id="results" class="results" hidden>
+          <div class="metrics">
+            <div class="card">
+              <div class="label">Temperature</div>
+              <div class="value"><span id="temp">--</span><span class="unit">?C</span></div>
+            </div>
+            <div class="card">
+              <div class="label">Humidity</div>
+              <div class="value"><span id="humidity">--</span><span class="unit">%</span></div>
+            </div>
+            <div class="card">
+              <div class="label">Rain Chance</div>
+              <div class="value"><span id="rain">--</span><span class="unit">%</span></div>
+            </div>
+          </div>
+
+          <div class="advice" id="advice" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>?? ?? ??????!</span>
+      </footer>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
